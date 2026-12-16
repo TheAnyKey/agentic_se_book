@@ -1,0 +1,31 @@
+﻿\documentclass[11pt, a4paper, openany]{book}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\title{Agentic Systems Engineering for Safety related Systems}
+\author{Simon Roth}
+\date{\today}
+
+\begin{document}
+\frontmatter
+\maketitle
+\tableofcontents
+\include{frontmatter/preface}
+
+\mainmatter
+\include{chapters/introduction}
+\include{chapters/hai}
+\include{chapters/metaengineering}
+\include{chapters/reliabilty}
+
+\backmatter
+\include{chapters/conclusion}
+\end{document}
